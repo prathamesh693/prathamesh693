@@ -4,7 +4,7 @@
 
 <h3 align="center" style="color: #1D8BF1; font-weight: normal;">
   AI Engineer | AI Safety & LLM Security | Agentic AI System Designer
-
+</h3>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1D8BF1&center=true&vcenter=true&width=850&lines=Data+Analyst+%7C+Data+Scientist;Agentic+AI+Builder+%7C+AI+Systems+Designer;Power+BI+%7C+SQL+%7C+Machine+Learning;Multi-Agent+AI+%7C+Text-to-SQL;Predictive+Analytics+%7C+Business+Intelligence;Building+AI-Powered+Enterprise+Systems;Open+to+Collaboration+and+Opportunities!&refresh=true" />
 </p>
