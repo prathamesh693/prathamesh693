@@ -1,14 +1,15 @@
 
 
-\<h1 align="center">Hi 👋, I'm Prathamesh Jadhav\</h1>
+<h1 align="center">Hi 👋, I'm Prathamesh Jadhav</h1>
 
-\<h3 align="center" style="color: #1D8BF1; font-weight: normal;">
+<h3 align="center" style="color: #1D8BF1; font-weight: normal;">
 &#x20; Associate Consultant | AI Engineer | Agentic AI & AI Systems
-\</h3>
+</h3>
 
-\<p align="center">
+
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1D8BF1&center=true&vcenter=true&width=850&lines=Building+Intelligent+AI+Applications;Agentic+AI+%7C+LLM+Engineering;AI+System+Design+%26+Architecture;Exploring+AI+Safety+%26+LLM+Security;Prompt+Engineering+%7C+MCP+%7C+LLM+Fine-tuning;Designing+Reliable+AI-Powered+Systems;Always+Learning.+Always+Building.&refresh=true](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=1D8BF1\&center=true\&vcenter=true\&width=850\&lines=Building+Intelligent+AI+Applications;Agentic+AI+%7C+LLM+Engineering;AI+System+Design+%26+Architecture;Exploring+AI+Safety+%26+LLM+Security;Prompt+Engineering+%7C+MCP+%7C+LLM+Fine-tuning;Designing+Reliable+AI-Powered+Systems;Always+Learning.+Always+Building.\&refresh=true)" />
-\</p>
+</p>
 
 ---
 
