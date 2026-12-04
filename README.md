@@ -26,28 +26,43 @@
 
 ---
 
+
 # 🛠️ Technical Skills & Technologies
 
 ### 🐍 Programming & Databases
 
-<p align="left">   <img src="[https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge\&logo=python\&logoColor=blue)" />   <img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   <img src="[https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   <img src="[https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge\&logo=mysql\&logoColor=white)" /> </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ---
 
 ### 🤖 AI, Agentic AI & LLM Engineering
 
-<p align="left">   <img src="[https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />   <img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />   <img src="[https://img.shields.io/badge/Prompt_Engineering-1D8BF1?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-1D8BF1?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge](https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/MCP-000000?style=for-the-badge](https://img.shields.io/badge/MCP-000000?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/LLM_Fine--tuning-FF6F00?style=for-the-badge](https://img.shields.io/badge/LLM_Fine--tuning-FF6F00?style=for-the-badge)" /> </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-1D8BF1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_Fine--tuning-FF6F00?style=for-the-badge" />
+</p>
 
 ---
 
 ### 🛡️ AI Safety, Security & System Design
 
 <p align="left">
-&#x20; <img src="[https://img.shields.io/badge/AI_Safety-00897B?style=for-the-badge](https://img.shields.io/badge/AI_Safety-00897B?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/LLM_Security-6A1B9A?style=for-the-badge](https://img.shields.io/badge/LLM_Security-6A1B9A?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Responsible_AI-1D8BF1?style=for-the-badge](https://img.shields.io/badge/Responsible_AI-1D8BF1?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/AI_System_Design-FF6F00?style=for-the-badge](https://img.shields.io/badge/AI_System_Design-FF6F00?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Prompt_Injection_Defense-455A64?style=for-the-badge](https://img.shields.io/badge/Prompt_Injection_Defense-455A64?style=for-the-badge)" />
+  <img src="https://img.shields.io/badge/AI_Safety-00897B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_Security-6A1B9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Responsible_AI-1D8BF1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_System_Design-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Injection_Defense-455A64?style=for-the-badge" />
 </p>
 
 ---
@@ -55,20 +70,26 @@
 ### 💻 Backend Development & APIs
 
 <p align="left">
-&#x20; <img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/REST_APIs-1D8BF1?style=for-the-badge](https://img.shields.io/badge/REST_APIs-1D8BF1?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/ChromaDB-5E35B1?style=for-the-badge](https://img.shields.io/badge/ChromaDB-5E35B1?style=for-the-badge)" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-1D8BF1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-5E35B1?style=for-the-badge" />
 </p>
 
 ---
 
 ### ⚡ AI Development Tools
 
-<p align="left">   <img src="[https://img.shields.io/badge/Cursor-000000?style=for-the-badge](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude-000000?style=for-the-badge\&logo=anthropic\&logoColor=white)" />   <img src="[https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge](https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Git-](https://img.shields.io/badge/Git-) F05032?style=for-the-badge&logo=git&logoColor=white" />   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
