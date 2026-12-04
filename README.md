@@ -146,8 +146,8 @@ A deep learning-based image classification project using convolutional neural ne
 # 📊 GitHub Statistics
 
 <p align="center">
-&#x20; <img src="[https://github-readme-stats.vercel.app/api?username=prathamesh693&show_icons=true&theme=radical&count_private=true&cache_seconds=1800](https://github-readme-stats.vercel.app/api?username=prathamesh693\&show_icons=true\&theme=radical\&count_private=true\&cache_seconds=1800)" alt="Prathamesh's GitHub Stats" width="400"/>
-&#x20; <img src="[https://github-readme-streak-stats.herokuapp.com/?user=prathamesh693&theme=radical&cache_seconds=1800](https://github-readme-streak-stats.herokuapp.com/?user=prathamesh693\&theme=radical\&cache_seconds=1800)" alt="GitHub Streak" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=prathamesh693&show_icons=true&theme=radical&count_private=true&cache_seconds=1800" alt="Prathamesh's GitHub Stats" width="400" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prathamesh693&theme=radical" alt="GitHub Streak" width="400" />
 </p>
 
 ---
@@ -155,7 +155,7 @@ A deep learning-based image classification project using convolutional neural ne
 # 📈 Contribution Activity
 
 <p align="center">
-&#x20; <img src="[https://github-readme-activity-graph.vercel.app/graph?username=prathamesh693&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=prathamesh693\&theme=react-dark\&hide_border=true)" alt="Contribution Graph" width="850"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathamesh693&theme=react-dark&hide_border=true" alt="Contribution Graph" width="850" />
 </p>
 
 ---
@@ -163,18 +163,18 @@ A deep learning-based image classification project using convolutional neural ne
 # 🌐 Connect With Me
 
 <p align="left">
-&#x20; <a href="[https://www.linkedin.com/in/prathamesh-jadhav-78b02523a/](https://www.linkedin.com/in/prathamesh-jadhav-78b02523a/)">
-&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; </a>
-&#x20; <a href="mailto\:prathameshj693\@gmail.com">
-&#x20;   <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; </a>
-&#x20; <a href="[https://www.kaggle.com/prathameshjadhav693](https://www.kaggle.com/prathameshjadhav693)">
-&#x20;   <img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
-&#x20; </a>
-&#x20; <a href="[https://github.com/prathamesh693](https://github.com/prathamesh693)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; </a>
+  <a href="https://www.linkedin.com/in/prathamesh-jadhav-78b02523a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:prathameshj693@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/prathameshjadhav693">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://github.com/prathamesh693">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
