@@ -146,8 +146,8 @@ A deep learning-based image classification project using convolutional neural ne
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prathamesh693&show_icons=true&theme=radical&count_private=true&cache_seconds=1800" alt="Prathamesh's GitHub Stats" width="400" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prathamesh693&theme=radical" alt="GitHub Streak" width="400" />
+  <img src="https://github-stats-extended.vercel.app/api?username=prathamesh693&show_icons=true&theme=radical&count_private=true&cache_seconds=1800" alt="Prathamesh's GitHub Stats" width="400" />
+  <img src="https://streak-stats.demolab.com/?user=prathamesh693&theme=radical" alt="GitHub Streak" width="400" />
 </p>
 
 ---
@@ -155,7 +155,7 @@ A deep learning-based image classification project using convolutional neural ne
 # 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathamesh693&theme=react-dark&hide_border=true" alt="Contribution Graph" width="850" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prathamesh693&theme=react-dark&hide_border=true" alt="Contribution Graph" width="850" />
 </p>
 
 ---
