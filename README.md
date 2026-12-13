@@ -197,3 +197,4 @@ A deep learning-based image classification project using convolutional neural ne
 <p align="center">
 &#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=1D8BF1&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=1D8BF1\&height=100\&section=footer)" />
 </p>
+
